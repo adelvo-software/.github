@@ -1,5 +1,7 @@
 # Adelvo Software
 
+[![Support my work on Ko-fi](https://img.shields.io/badge/%E2%99%A5_Support_my_work-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/adelvo)
+
 **Professional software tools for live video production, audio routing, and media workflows.**
 
 🌐 [adelvo.io](https://adelvo.io)
