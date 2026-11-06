@@ -64,7 +64,7 @@ Fast vMix input thumbnail generator. Supports all input types, key-based URLs, a
 <a href="https://github.com/adelvo-software/dp-thumbnail-server"><img src="https://raw.githubusercontent.com/adelvo-software/dp-thumbnail-server/main/docs/screenshot.jpg" width="49%" alt="DP Thumbnail Server"></a>
 
 ### 🔌 [MDE Audio Drivers](https://github.com/adelvo-software/mde-audio-drivers) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Open Source](https://img.shields.io/badge/Open_Source-3b82f6?style=flat) ![macOS](https://img.shields.io/badge/macOS-ff7e00?style=flat)
-Free virtual stereo audio devices for macOS — up to 8 independent BlackHole-based drivers. Standard .pkg installer with customizable components. GPL-3.0.
+Free virtual audio devices for MixDesk X and any macOS app — up to 8 stereo loops (MixDesk X System, WebRTC, Mix 3–8) plus an optional 16-channel device, based on BlackHole. Signed & notarized .pkg with customizable components. GPL-3.0.
 
 <a href="https://github.com/adelvo-software/mde-audio-drivers"><img src="images/mde-audio-drivers.jpg" width="49%" alt="MDE Audio Drivers"></a>
 
